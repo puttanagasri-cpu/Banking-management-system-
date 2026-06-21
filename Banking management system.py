@@ -1,0 +1,35 @@
+# Banking Management System
+
+balance = 1000
+
+while True:
+    print("\n===== Banking Management System =====")
+    print("1. Deposit")
+    print("2. Withdraw")
+    print("3. Check Balance")
+    print("4. Exit")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice == 1:
+        amount = float(input("Enter amount to deposit: "))
+        balance += amount
+        print("Amount Deposited Successfully!")
+
+    elif choice == 2:
+        amount = float(input("Enter amount to withdraw: "))
+        if amount <= balance:
+            balance -= amount
+            print("Amount Withdrawn Successfully!")
+        else:
+            print("Insufficient Balance!")
+
+    elif choice == 3:
+        print("Current Balance:", balance)
+
+    elif choice == 4:
+        print("Thank You for Using Banking Management System")
+        break
+
+    else:
+        print("Invalid Choice! Please Try Again.")
